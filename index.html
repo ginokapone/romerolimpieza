@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clean House Services</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            background: #1e90ff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #1e90ff;
+            margin-bottom: 12px;
+        }
+
+        /* BOTÓN FLOTANTE DE WHATSAPP CON W PROFESIONAL */
+        .whatsapp-float {
+            position: fixed;
+            width: 65px;
+            height: 65px;
+            bottom: 25px;
+            right: 25px;
+            background-color: #25D366;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0px 2px 10px rgba(0,0,0,0.3);
+            z-index: 9999;
+            transition: transform .3s ease, box-shadow .3s ease;
+            text-decoration: none;
+        }
+
+        .fancy-w {
+            font-family: "Segoe UI Black", "Arial Black", sans-serif;
+            font-weight: 900;
+            color: white;
+            font-size: 36px;
+            letter-spacing: -2px;
+            user-select: none;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0px 4px 14px rgba(0,0,0,0.4);
+        }
+
+        footer {
+            background: #f2f2f2;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        .contact-box {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            border-radius: 8px;
+            border: solid 1px #ccc;
+        }
+
+        button {
+            background: #1e90ff;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            margin-top: 15px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #0f65c7;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Clean House Services</h1>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#about">Sobre Nosotros</a>
+            <a href="#contacto">Contáctenos</a>
+        </nav>
+    </header>
+
+    <section id="inicio">
+        <h2>Bienvenidos a Clean House Services</h2>
+        <p>Somos expertos en limpieza profesional de casas, apartamentos y oficinas.</p>
+    </section>
+
+    <section id="servicios">
+        <h2>Servicios</h2>
+        <ul>
+            <li>Limpieza profunda</li>
+            <li>Limpieza semanal o mensual</li>
+            <li>Limpieza de mudanza (move in / move out)</li>
+            <li>Limpieza de oficinas</li>
+            <li>Limpieza de cocinas y baños</li>
+        </ul>
+    </section>
+
+    <section id="about">
+        <h2>Sobre Nosotros</h2>
+        <p>
+            Somos una compañía con pila años de experiencia en limpieza profesional.
+            Nuestro compromiso es ofrecer calidad, puntualidad y confianza.
+        </p>
+    </section>
+
+    <section id="contacto">
+        <h2>Contáctenos</h2>
+
+        <div class="contact-box">
+            <form>
+                <label>Nombre:</label>
+                <input type="text" required>
+
+                <label>Email:</label>
+                <input type="email" required>
+
+                <label>Mensaje:</label>
+                <textarea rows="5" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2025 Clean House Services — Todos los derechos reservados.
+    </footer>
+
+    <!-- BOTÓN DE WHATSAPP CON W BONITA -->
+    <a href="https://wa.me/18573985497" target="_blank" class="whatsapp-float">
+        <div class="fancy-w">W</div>
+    </a>
+
+</body>
+</html>
